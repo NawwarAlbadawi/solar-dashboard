@@ -227,5 +227,26 @@
     "maxSoc": 93,
     "selfSufficiencyPct": 100,
     "samples": 3
+  },
+  {
+    "date": "2026-11-29",
+    "pvKwh": 0,
+    "loadKwh": 0.44,
+    "gridKwh": 0.02,
+    "battChargeKwh": 0,
+    "battDischargeKwh": 0,
+    "solarActiveHours": 0,
+    "solarPoweredHours": 0,
+    "batteryPowerHours": 0,
+    "gridPowerHours": 0.17,
+    "gridAvailableHours": 0.17,
+    "gridArrivals": 1,
+    "peakSunHours": 0,
+    "peakLoadW": 102,
+    "peakPvW": 0,
+    "minSoc": 93,
+    "maxSoc": 93,
+    "selfSufficiencyPct": 96,
+    "samples": 1
   }
 ]
