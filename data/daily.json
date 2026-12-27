@@ -819,22 +819,22 @@
   {
     "date": "2026-12-27",
     "pvKwh": 1.81,
-    "loadKwh": 3.11,
+    "loadKwh": 4.09,
     "gridKwh": 0.21,
     "battChargeKwh": 0,
-    "battDischargeKwh": 0,
+    "battDischargeKwh": 0.27,
     "solarActiveHours": 0.75,
     "solarPoweredHours": 0.75,
-    "batteryPowerHours": 0,
+    "batteryPowerHours": 0.75,
     "gridPowerHours": 0.92,
-    "gridAvailableHours": 1.67,
+    "gridAvailableHours": 2.42,
     "gridArrivals": 1,
     "peakSunHours": 7.77,
-    "peakLoadW": 249,
+    "peakLoadW": 341,
     "peakPvW": 233,
-    "minSoc": 92,
+    "minSoc": 43,
     "maxSoc": 95,
-    "selfSufficiencyPct": 93,
-    "samples": 3
+    "selfSufficiencyPct": 95,
+    "samples": 4
   }
 ]
